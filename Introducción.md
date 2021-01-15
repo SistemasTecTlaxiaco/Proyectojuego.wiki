@@ -3,5 +3,5 @@ El documento final está conformado de la siguiente manera: contiene informació
 
     * Alcance: El alcance de la aplicación educativa es facilitar el aprendizaje de los alumnos de educación preescolar, mediante la buena administración
 de los avances de los temas que se deben de guardar en la aplicación, esto será posible a través de los registros de los datos de cada uno de los alumnos
-    * Objetivo: Ofrecer una herramienta educativa para facilitar el aprendizaje de los alumnos con base al registro de sus datos,
+      * Objetivo: Ofrecer una herramienta educativa para facilitar el aprendizaje de los alumnos con base al registro de sus datos,
 almacenar y llevar un control del avance de cada tema que corresponde a cada nivel o grado.
