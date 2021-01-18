@@ -1,4 +1,4 @@
-![](Doc/logotec.jpg)TECNOLÓGICO NACIONAL DE MÉXICO
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/logotec.jpg)TECNOLÓGICO NACIONAL DE MÉXICO
 
 INSTITUTO TECNOLÓGICO DE TLAXIACO
 
