@@ -20,7 +20,8 @@ Tabla 3: Apartado de guardado del avance de cada alumno
 
 # OBJ-03 Gestionar actividades de aprendizaje 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/ob3.jpg)
+
 Ilustración 4: OBJ-03 Gestionar actividades de aprendizaje
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/t3.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/t4.jpg)
 Tabla 4: Apartado de selección de niveles y temas
