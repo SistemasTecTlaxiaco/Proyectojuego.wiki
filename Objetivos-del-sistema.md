@@ -11,4 +11,6 @@ Ilustración 2:OBJ-01 Gestión de los datos del alumno
 Tabla 2:Apartado de registro de datos de los alumnos
 
 # OBJ-02: Gestionar el historial de los alumnos
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/ob2.jpg)
 
+Ilustración 3: OBJ-02: Gestionar el historial de los alumnos
