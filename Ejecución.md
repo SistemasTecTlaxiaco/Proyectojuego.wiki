@@ -29,6 +29,7 @@ Diseño del modulo Figuras
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d10.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d11.jpg)
+#  sprint 4
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d12.jpg)
 
@@ -43,13 +44,4 @@ Diseño del modulo Figuras
 
 
 
-#  sprint 4
-Diseño del modulo
 
-código
- 
-
-
-Diseño del modulo 
-
-código
