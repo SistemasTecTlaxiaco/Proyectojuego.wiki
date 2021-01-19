@@ -7,4 +7,5 @@ elementos:
 * • Casos de Uso.
 
 Relaciones de Uso, Herencia y Comunicación
+
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/i39.jpg)
