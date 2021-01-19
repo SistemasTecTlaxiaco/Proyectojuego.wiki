@@ -10,7 +10,8 @@ Diseño de selección de temas
 codigo
 
 # sprint 3
-Diseño del modulo Figuras
+* Modulo Figuras
+
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d1.jpg)
 
 
@@ -30,6 +31,7 @@ Diseño del modulo Figuras
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d11.jpg)
 #  sprint 4
+* Modulo de Números
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d12.jpg)
 
