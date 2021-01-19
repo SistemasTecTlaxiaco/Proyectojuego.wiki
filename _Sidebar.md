@@ -28,7 +28,7 @@
 ## [Vistas de implementacion](https://github.com/Francisco536/Proyectojuego/wiki/Vistas-de-implementaci%C3%B3n)
 ## [Gestion de repositorio](https://github.com/Francisco536/Proyectojuego/wiki/Gesti%C3%B3n-de-Repositorios)
 ## [Metodologia de desarrollo](https://github.com/Francisco536/Proyectojuego/wiki/Metodolog%C3%ADa-de-desarrollo)
-## [Ejeución](https://github.com/Francisco536/Proyectojuego/wiki/Ejecucion)
+## [Ejecución](https://github.com/Francisco536/Proyectojuego/wiki/Ejecuci%C3%B3n)
 ## [Conclusion](https://github.com/Francisco536/Proyectojuego/wiki/Conclusi%C3%B3n)
 ## [Cierre](https://github.com/Francisco536/Proyectojuego/wiki/Cierre-(Acta-de-acuerdo-de-las-reuniones))
 ## [Acrónimos](https://github.com/Francisco536/Proyectojuego/wiki/Acr%C3%B3nimos)
