@@ -5,9 +5,8 @@ operaciones y relaciones entre objetos.
 Los diagramas de clases ofrecen una serie de beneficios para toda organización. Usa los
 diagramas de clases UML para:
 
-* • Comprender mejor la visión general de los esquemas de una aplicación.
-* • Expresar visualmente cualesquier necesidades específicas de un sistema y divulgar
-* esa información en toda la empresa.
+* Comprender mejor la visión general de los esquemas de una aplicación.
+* Expresar visualmente cualesquier necesidades específicas de un sistema y divulgar esa información en toda la empresa.
 
 Crear diagramas detallados que resalten cualquier código específico que será necesario
 programar e implementar en la estructura descrita
