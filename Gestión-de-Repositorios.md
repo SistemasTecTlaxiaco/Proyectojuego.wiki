@@ -14,3 +14,6 @@ Resultados de la pestaña colaboradores
 Resultado de la ventana commits
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/i50_i51.jpg)
 
+Resultados de la pestaña Red
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/i52.jpg)
+
