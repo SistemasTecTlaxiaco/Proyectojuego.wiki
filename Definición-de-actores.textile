@@ -1,3 +1,6 @@
 ACTORES
 
 !https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/i22.jpg!
+
+ACT-01 Administrador del sistema
+!https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/t18.jpg!
