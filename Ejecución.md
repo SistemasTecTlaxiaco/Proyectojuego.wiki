@@ -7,9 +7,10 @@
 # sprint 2
 * Selección de temas 
 
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d22.jpg)
+
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d21.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d22.jpg)
 
 
 # sprint 3
