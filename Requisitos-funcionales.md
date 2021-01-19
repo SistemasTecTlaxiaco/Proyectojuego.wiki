@@ -29,10 +29,12 @@ Tabla 9: RF-02 seleccionar nivel
 Ilustración 13: RF-03: Seleccionar temas educativos
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/t10.jpg)
+
 Tabla 10: RF-03 seleccionar temas educativos
 
 # RF-04: Guardar el avance de los temas de cada alumno en la aplicación
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/i14_t11.jpg)
 
-Tabla 11: RF-03 Guardar el avance de los temas de cada alumno en la app
+# RF-05: Buscar informacion 
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/i15_t12.jpg)
