@@ -1,13 +1,13 @@
 # sprint 1
 
-Diseño del login 
-codigo
+* Login
+
 
 
 # sprint 2
-Diseño de selección de temas 
+* Selección de temas 
 
-codigo
+
 
 # sprint 3
 * Modulo Figuras
@@ -42,6 +42,16 @@ codigo
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d15.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d16.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d117.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d18.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d19.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d20.jpg)
+
+
 
 
 
