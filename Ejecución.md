@@ -11,13 +11,18 @@ codigo
 
 # sprint 3
 Diseño del modulo Figuras
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d1.jpg)
 
-código
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d2.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d3.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d4.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d6.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d8.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d9.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d10.jpg)
 
 
-Diseño del modulo  
-
-código
 
 
 
