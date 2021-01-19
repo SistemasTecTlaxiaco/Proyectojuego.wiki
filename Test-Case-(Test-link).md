@@ -1,6 +1,7 @@
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/hoja.jpg)
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/hoja1.jpg)
+ ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/hoja1.jpg)
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/hoja2.jpg)
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/hoja3.jpg)
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/hoja4.jpg)
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/hoja5.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/hoja6.jpg)
