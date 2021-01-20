@@ -13,6 +13,7 @@
 
 * Modulo Abecedario
 Pagina principal
+
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a.jpg)
 
 Nivel 1
@@ -43,9 +44,11 @@ Nivel 4
 # sprint 3
 * Modulo Figuras
 Pagina principal
+
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d1.jpg)
 
 Seleccion de nivel
+
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d2.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d3.jpg)
