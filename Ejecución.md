@@ -120,6 +120,7 @@ Iniciamos con el registro en TestRail.
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p11.jpg)
 
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p12.jpg)
 
 
 
