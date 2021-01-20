@@ -6,11 +6,15 @@
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/l2.jpg)
 
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/ll1.jpg)
+
+
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/l3.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/l4.jpg)
 
 * Pruebas
+
 Iniciamos con el registro en TestRail. 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
 
