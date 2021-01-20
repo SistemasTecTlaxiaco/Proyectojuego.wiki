@@ -10,6 +10,21 @@
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/l4.jpg)
 
+* Pruebas
+Iniciamos con el registro en TestRail. 
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p2.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p3.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p4.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p5.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p6.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p7.jpg)
 
 # sprint 2
 * Selección de temas 
@@ -48,6 +63,22 @@ Nivel 3
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a10.jpg)
 
+* Pruebas
+
+Iniciamos con el registro en TestRail. 
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p2.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p3.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p4.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p5.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p6.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p7.jpg)
 
 # sprint 3
 * Modulo Figuras
@@ -73,6 +104,23 @@ Seleccion de nivel
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d10.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d11.jpg)
+
+* Pruebas
+Iniciamos con el registro en TestRail. 
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p2.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p3.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p4.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p5.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p6.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p7.jpg)
+
 #  sprint 4
 * Modulo de Números
 
