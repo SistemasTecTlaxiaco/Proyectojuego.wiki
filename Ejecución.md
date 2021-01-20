@@ -16,6 +16,7 @@
 * Pruebas
 
 Iniciamos con el registro en TestRail. 
+
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p2.jpg)
@@ -31,6 +32,7 @@ Iniciamos con el registro en TestRail.
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p7.jpg)
 
 # sprint 2
+
 * Selección de temas 
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d22.jpg)
@@ -44,12 +46,14 @@ Pagina principal
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a.jpg)
 
 Seleccion de niveles
+
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a1.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a2.jpg)
 Nivel 1
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a3.jpg)
+
 Nivel 2
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a4.jpg)
@@ -57,6 +61,7 @@ Nivel 2
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a5.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a6.jpg)
+
 Nivel 3
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a7.jpg)
@@ -70,6 +75,7 @@ Nivel 3
 * Pruebas
 
 Iniciamos con el registro en TestRail. 
+
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p2.jpg)
@@ -85,6 +91,7 @@ Iniciamos con el registro en TestRail.
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p7.jpg)
 
 # sprint 3
+
 * Modulo Figuras
 
 Pagina principal
@@ -110,7 +117,9 @@ Seleccion de nivel
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d11.jpg)
 
 * Pruebas
-Iniciamos con el registro en TestRail. 
+
+Iniciamos con el registro en TestRail.
+ 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p2.jpg)
@@ -126,6 +135,7 @@ Iniciamos con el registro en TestRail.
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p7.jpg)
 
 #  sprint 4
+
 * Modulo de Números
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d12.jpg)
