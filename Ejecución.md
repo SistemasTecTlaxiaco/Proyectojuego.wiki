@@ -94,7 +94,8 @@ Seleccion de nivel
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d20.jpg)
 
-* Pruebas
+# Pruebas
+
 Iniciamos con el registro en TestRail. 
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
