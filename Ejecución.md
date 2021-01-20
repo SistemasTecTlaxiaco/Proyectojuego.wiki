@@ -39,56 +39,6 @@ Iniciamos con el registro en TestRail.
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d21.jpg)
 
-* Modulo Abecedario
-
-Pagina principal
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a.jpg)
-
-Seleccion de niveles
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a1.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a2.jpg)
-Nivel 1
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a3.jpg)
-
-Nivel 2
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a4.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a5.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a6.jpg)
-
-Nivel 3
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a7.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a8.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a9.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a10.jpg)
-
-* Pruebas
-
-Iniciamos con el registro en TestRail. 
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p2.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p3.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p4.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p5.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p6.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p7.jpg)
 
 # sprint 3
 
