@@ -2,6 +2,13 @@
 
 * Login
 
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/l1.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/l2.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/l3.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/l4.jpg)
 
 
 # sprint 2
