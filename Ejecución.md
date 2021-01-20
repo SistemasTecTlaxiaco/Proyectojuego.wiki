@@ -70,19 +70,19 @@ Seleccion de nivel
 
 Iniciamos con el registro en TestRail.
  
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p11.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p2.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p22.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p3.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p33.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p4.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p44.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p5.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p55.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p6.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p66.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p7.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p77.jpg)
 
 #  sprint 4
 
