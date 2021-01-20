@@ -17,21 +17,21 @@ Pagina principal
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a.jpg)
 
-Nivel 1
+Seleccion de niveles
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a1.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a2.jpg)
-Nivel 2
+Nivel 1
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a3.jpg)
-Nivel 3
+Nivel 2
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a4.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a5.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a6.jpg)
-Nivel 4
+Nivel 3
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/a7.jpg)
 
