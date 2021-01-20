@@ -13,6 +13,19 @@
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/l4.jpg)
 
+* Modulo Vocales
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/v11.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/v2.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/v3.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/v4.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/v5.jpg)
+
+
 * Pruebas
 
 Iniciamos con el registro en TestRail. 
