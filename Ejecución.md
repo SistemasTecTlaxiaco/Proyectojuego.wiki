@@ -16,7 +16,7 @@
 
 * Pruebas
 
-Iniciamos con el registro en TestRaily. 
+Iniciamos con el registro en TestRail. 
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
 
@@ -53,6 +53,7 @@ Iniciamos con el registro en TestRaily.
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/v5.jpg)
 
 * Pruebas
+
 ![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp10.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp2.jpg)
@@ -91,11 +92,12 @@ Seleccion de nivel
 
 * Pruebas
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp4.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp4.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp5.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp5.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp6.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp6.jpg)
+
 
 
 
@@ -124,11 +126,12 @@ Seleccion de nivel
 
 * Pruebas
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp7.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp7.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp8.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp8.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp9.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp9.jpg)
+
 
 
 
