@@ -14,7 +14,7 @@
 
 
 
-* Pruebas
+# Pruebas del sprint 1
 
 Iniciamos con el registro en TestRail. 
 
@@ -52,7 +52,7 @@ Iniciamos con el registro en TestRail.
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/v5.jpg)
 
-* Pruebas
+# Pruebas del sprint 2
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp10.jpg)
 
@@ -90,7 +90,7 @@ Seleccion de nivel
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d11.jpg)
 
 
-* Pruebas
+# Pruebas del sprint 3
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp4.jpg)
 
@@ -124,7 +124,7 @@ Seleccion de nivel
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d20.jpg)
 
 
-* Pruebas
+# Pruebas del sprint 4
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp7.jpg)
 
