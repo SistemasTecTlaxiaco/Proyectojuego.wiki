@@ -8,7 +8,6 @@
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/ll1.jpg)
 
-
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/l3.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/l4.jpg)
@@ -54,12 +53,12 @@ Iniciamos con el registro en TestRaily.
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/v5.jpg)
 
 * Pruebas
+![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp10.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp1.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp2.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp2.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp3.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp3.jpg)
 
 
 
