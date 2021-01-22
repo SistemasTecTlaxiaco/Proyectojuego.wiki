@@ -54,9 +54,11 @@ Iniciamos con el registro en TestRail.
 
 # Pruebas del sprint 2
 
-![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp10.jpg)
+A continuación se visualizan la pruebas del sprint 2 en test Raily
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp2.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp10.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/master/Doc/sp3.jpg)
 
