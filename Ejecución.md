@@ -17,7 +17,7 @@
 
 * Pruebas
 
-Iniciamos con el registro en TestRail. 
+Iniciamos con el registro en TestRaily. 
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
 
@@ -53,6 +53,16 @@ Iniciamos con el registro en TestRail.
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/v5.jpg)
 
+* Pruebas
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp1.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp2.jpg)
+
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp3.jpg)
+
+
+
 # sprint 3
 
 * Modulo Figuras
@@ -79,23 +89,16 @@ Seleccion de nivel
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d11.jpg)
 
+
 * Pruebas
 
-Iniciamos con el registro en TestRail.
- 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p11.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp4.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p22.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp5.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p33.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp6.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p44.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p55.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p66.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p77.jpg)
 
 #  sprint 4
 
@@ -119,35 +122,15 @@ Iniciamos con el registro en TestRail.
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d20.jpg)
 
-# Pruebas
 
-Iniciamos con el registro en TestRail. 
+* Pruebas
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p4.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp7.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp8.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p3.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp9.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p4.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p5.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p6.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p7.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p8.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p9.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p10.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p11.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p12.jpg)
-
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p13.jpg)
 
 
 
