@@ -123,7 +123,7 @@ Seleccion de nivel
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d19.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/d20.jpg)
+
 
 
 # Pruebas del sprint 4
