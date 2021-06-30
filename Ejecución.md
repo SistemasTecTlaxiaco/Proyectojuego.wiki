@@ -136,11 +136,9 @@ Seleccion de nivel
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/sp11.jpg)
 
-
-##** #REALIDAD AUMENTADA**
-**# *SPRINT 4**
-
-**# *SPRINT 5**
+# REALIDAD AUMENTADA
+# sprint 4
+# sprint 5
 
 
 
