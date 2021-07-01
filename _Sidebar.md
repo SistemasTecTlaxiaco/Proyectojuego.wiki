@@ -30,8 +30,8 @@
 ## [Metodologia de desarrollo](https://github.com/Francisco536/Proyectojuego/wiki/Metodolog%C3%ADa-de-desarrollo)
 ## [Ejecución](https://github.com/Francisco536/Proyectojuego/wiki/Ejecuci%C3%B3n)
 ## REALIDAD AUMENTADA
-* ## [Sprint 4](https://github.com/Francisco536/Proyectojuego/wiki/Sprint4)
-* ## [Sprint 5](https://github.com/Francisco536/Proyectojuego/wiki/Sprint5)
+* ## [Sprint 4](https://github.com/SistemasTecTlaxiaco/Proyectojuego/wiki/Sprint-4)
+* ## [Sprint 5](https://github.com/SistemasTecTlaxiaco/Proyectojuego/wiki/Sprint-5)
 ## [Conclusion](https://github.com/Francisco536/Proyectojuego/wiki/Conclusi%C3%B3n)
 ## [Cierre](https://github.com/Francisco536/Proyectojuego/wiki/Cierre-(Acta-de-acuerdo-de-las-reuniones))
 ## [Acrónimos](https://github.com/Francisco536/Proyectojuego/wiki/Acr%C3%B3nimos)
