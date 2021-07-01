@@ -139,21 +139,21 @@ Seleccion de nivel
 # REALIDAD AUMENTADA
 # sprint 4
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp1.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p2.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp2.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p3.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp3.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p4.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp4.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p5.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp5.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p6.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp6.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p7.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp7.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p8.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp8.jpg)
 
 # sprint 5
 
