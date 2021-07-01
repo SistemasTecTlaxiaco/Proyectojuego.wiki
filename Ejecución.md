@@ -141,7 +141,7 @@ Seleccion de nivel
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p1.jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p2.jpg
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p2.jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/p3.jpg)
 
