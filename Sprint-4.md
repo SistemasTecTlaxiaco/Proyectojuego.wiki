@@ -2,7 +2,7 @@
 # sprint 4
 
 
-![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/master/Doc/pp8%20(8).jpg)
+Diseño, codificación y pruebas
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/master/Doc/pp8%20(7).jpg)
 
