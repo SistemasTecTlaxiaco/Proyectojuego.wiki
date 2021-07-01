@@ -139,15 +139,15 @@ Seleccion de nivel
 # REALIDAD AUMENTADA
 # sprint 4
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp1.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp8(1).jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp2.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp8(2).jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp3.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp8(3).jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp4.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp8(4).jpg)
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp5.jpg)
+![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp8(5)jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp6.jpg)
 
