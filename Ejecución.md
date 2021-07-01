@@ -139,7 +139,8 @@ Seleccion de nivel
 # REALIDAD AUMENTADA
 # sprint 4
 
-![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp8(1).jpg)
+
+![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/master/Doc/pp8%20(1).jpg)
 
 ![](https://github.com/Francisco536/Proyectojuego/blob/Desarrollo/Doc/pp8(2).jpg)
 
