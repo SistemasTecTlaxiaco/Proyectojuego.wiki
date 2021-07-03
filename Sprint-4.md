@@ -26,6 +26,12 @@ Diseño, codificación y pruebas
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/master/Doc/RA6.jpg)
 
+![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/master/Doc/pp8%20(8).jpg)
+
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/master/Doc/pp8%20(2).jpg)
 
+![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/master/Doc/RA7.jpg)
+
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/master/Doc/pp8%20(1).jpg)
+
+![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/master/Doc/RA8.jpg)
