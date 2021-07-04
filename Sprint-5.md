@@ -2,5 +2,5 @@
 # sprint 5
 
 
-![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/master/Doc/pp8%20(8).jpg)
+![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/pp8%20(8).jpg)
 
