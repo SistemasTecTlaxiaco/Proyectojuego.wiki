@@ -17,9 +17,10 @@ Enseguida se visualiza la ventana en donde se agregaron los casos de uso
 posteriormente se agregar los pasos de cada caso de uso
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/RA2.jpg)
 
-
+Enseguida se visualiza el primer diseño del objeto 3D, este caso es la letra a.
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/pp8%20(6).jpg)
 
+Después se codifica, para agregar la posición y mostrar el objeto, además permitiendo girar y hacer grande el objeto.
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/pp8%20(5).jpg)
 
 pruebas
@@ -28,7 +29,7 @@ pruebas
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/RA4.jpg)
 
-
+Enseguida se visualiza el segundo diseño del objeto 3D, este caso es la letra e.
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/pp8%20(4).jpg)
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/pp8%20(3).jpg)
@@ -41,7 +42,7 @@ pruebas
 
 
 
-
+Enseguida se visualiza el primer diseño del objeto 3D, este caso es la letra i.
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/pp8%20(2).jpg)
 
 pruebas
