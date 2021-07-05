@@ -3,10 +3,12 @@
 
 
 Diseño, codificación y pruebas
+A continuación se visualiza el código para mostrara el objeto y colocarlo en un posición,el código es el siguiente:
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/pp8%20(7).jpg)
 
 Pruebas
+
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/RA1.jpg)
 
