@@ -6,6 +6,8 @@
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/RA9.jpg)
 
+![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/RA11.jpg)
+
 # Pruebas
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/PP(9).jpg)
@@ -13,6 +15,8 @@
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/PP(10).jpg)
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/RA10.jpg)
+
+![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/RA12.jpg)
 
 # Pruebas 
 
