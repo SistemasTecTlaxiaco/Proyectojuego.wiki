@@ -7,7 +7,7 @@
 A continuación se visualiza el objeto 3D que se usará
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/RA9.jpg)
 
-
+El código a usar es el siguiente, en la cual al momento de mostrar el objeto se reproducirá un audio.
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/RA11.jpg)
 
 # Pruebas
