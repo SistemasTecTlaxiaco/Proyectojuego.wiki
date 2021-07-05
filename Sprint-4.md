@@ -24,9 +24,10 @@ Después se codifica, para agregar la posición y mostrar el objeto, además per
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/pp8%20(5).jpg)
 
 pruebas
-
+En las pruebas con el software TesRail, agregamos el objeto a testear.
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/RA3.jpg)
 
+Enseguida se visualiza el gráfico del testeo, el resultado fue aprobatorio.
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/RA4.jpg)
 
 Enseguida se visualiza el segundo diseño del objeto 3D, este caso es la letra e.
