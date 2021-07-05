@@ -1,4 +1,4 @@
-                             ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/PORTADA.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/PORTADA.jpg)
 
 
        
