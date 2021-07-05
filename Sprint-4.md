@@ -55,4 +55,5 @@ pruebas
 
 pruebas
 
+En la prueba final, se visualiza que cada uno de los objetos se encuentra de manera visible y se distinguen, por lo tanto el resultado es aprobatorio.
 ![](https://github.com/SistemasTecTlaxiaco/Proyectojuego/blob/Desarrollo/Doc/RA8.jpg)
